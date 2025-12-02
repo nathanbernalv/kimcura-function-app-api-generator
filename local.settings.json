@@ -1,0 +1,11 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "",
+    "FUNCTIONS_WORKER_RUNTIME": "java"
+  },
+  "OPENAI_API_KEY": "TU_API_KEY",
+  "DB_URL": "jdbc:postgresql://sibio.ddns.net:5432/kimcura",
+  "DB_USER": "kimcuradmin",
+  "DB_PASS": "lulu$2025"
+}
